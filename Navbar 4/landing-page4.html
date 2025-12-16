@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">                                                                                                                                                                                                                
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Navbar4</title>
+</head>
+	<style>
+	.navbar {
+		background-color: blue;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 10px 25px;
+		border-radius: 50px 50px 50px 50px;
+	}
+	.logo {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+	.logo img {
+		width: 45px;
+	}
+	.text-logo {
+		display: flex;
+		flex-direction: column;
+		line-height: 1.1;
+	}
+	.judul {
+		font-weight: bold;
+		color: white;
+		font-size: 20px;
+	}
+	.sub-judul {
+		font-size: 14px;
+		color: gray;
+	}
+	.menu {
+		list-style: none;
+		display: flex;
+		gap: 20px;
+	}
+	.menu a {
+		color: white;
+		text-decoration: none;
+	}
+	.menu a hover {
+		color: blue;
+	}
+	
+	.menu li a {
+	color: #ddd;
+	text-decoration: none;
+	font-size: 16px;
+	transition: 0.3s;
+	
+	background-color: white;
+	color: #007bff;
+	padding: 10px 20px;
+	text-decoration: none;
+	font-weight: bold;
+	border-radius: 5px;
+	}
+	
+	.menu li a:hover {
+		background-color: grey;
+		color: white;
+		} 
+	</style>
+	
+	
+	<body>
+	<nav class="navbar">
+		<div class="logo">
+			<img src="wk.png" alt="Logo Wikrama">
+				<div class="text-logo">
+			<div class="judul">Perpustakaan</div>
+			<div class="sub-judul">Wikrama</div>
+		</div>
+		</div>
+			<ul  class="menu">
+			<li><a href="#">Dashboard</a></li>
+			<li><a href="file:///C:/Users/ariel/OneDrive/Documents/LKPD/Navbar/componen/portofoilp/LatihanHTML&CSS.html">Profil</a></li>
+			<li><a href="#">Peminjamam</a></li>
+			<li><a href="file:///C:/Users/ariel/OneDrive/Documents/LKPD/Navbar/componen/Latihan%20Card/index.html#">Daftar Pengunjung</a></li>
+			</ul>
+	</nav>
+</body>
+</html>

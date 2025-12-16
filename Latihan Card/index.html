@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">                                                                                                                                                                                                                
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Pengunjung</title>
+	
+	<style>
+	.navbar {
+		background-color: blue;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 10px 25px;
+		border-radius: 50px 50px 50px 50px;
+	}
+	.logo {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+	.logo img {
+		width: 45px;
+	}
+	.text-logo {
+		display: flex;
+		flex-direction: column;
+		line-height: 1.1;
+	}
+	.judul {
+		font-weight: bold;
+		color: white;
+		font-size: 20px;
+	}
+	.sub-judul {
+		font-size: 14px;
+		color: gray;
+	}
+	.menu {
+		list-style: none;
+		display: flex;
+		gap: 20px;
+	}
+	.menu a {
+		color: white;
+		text-decoration: none;
+	}
+	.menu a hover {
+		color: blue;
+	}
+	
+	.menu li a {
+	color: #ddd;
+	text-decoration: none;
+	font-size: 16px;
+	transition: 0.3s;
+	
+	background-color: white;
+	color: #007bff;
+	padding: 10px 20px;
+	text-decoration: none;
+	font-weight: bold;
+	border-radius: 5px;
+	}
+	
+	.menu li a:hover {
+		background-color: grey;
+		color: white;
+		} 
+	
+	
+	
+	
+	
+	.card {
+		width: 150px;
+		border: 1px solid blue;
+		border-radius: 10px;	
+		box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+		overflow: hidden;
+		text-align: center;
+		margin: 5px;
+		}
+		
+	.card-img {
+		width: 100%;
+		height: 170px;
+		object-fit: cover;
+		}
+		
+	.card-title {
+		font-size: 18px
+		margin: 10px 0 5px
+		}
+		
+	.card-subtitle {
+		font-size: 10px
+		margin: 10px 0 5px;
+		color: blue;	
+		}
+		
+	#card-bin {
+		color: #ddd;
+	text-decoration: none;
+	font-size: 16px;
+	transition: 0.3s;
+	
+	background-color: white;
+	color: #007bff;
+	padding: 10px 20px;
+	text-decoration: none;
+	font-weight: bold;
+	border-radius: 5px;
+	}
+	
+	#card-bin:hover {
+		background-color: grey;
+		color: red;
+		} 
+		
+	.container {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+		
+		justify-content: center;
+		padding-top: 20px;
+		}
+	</style>
+</head>
+<body>
+	<nav class="navbar">
+		<div class="logo">
+			<img src="asstes/img/wkk.png" alt="Logo Wikrama">
+				<div class="text-logo">
+			<div class="judul">Perpustakaan</div>
+			<div class="sub-judul">Wikrama</div>
+		</div>
+		</div>
+			<ul  class="menu">
+			<li><a href="file:///C:/Users/ariel/OneDrive/Documents/LKPD/Navbar/componen/Navbar%204/landing-page4.html">Dashboard</a></li>
+			<li><a href="file:///C:/Users/ariel/OneDrive/Documents/LKPD/Navbar/componen/portofoilp/LatihanHTML&CSS.html">Profil</a></li>
+			<li><a href="#">Peminjamam</a></li>
+			<li><a href="file:///C:/Users/ariel/OneDrive/Documents/LKPD/Navbar/componen/Latihan%20Card/index.html#">Daftar Pengunjung</a></li>
+			</ul>
+	</nav>
+	<center><h3>Daftar Kunjungan</h3></center>
+	<div class="container">
+	<div class="card">
+		<img class="card-img" src="asstes/img/b.jpg">
+			<h3 class="card-title">
+				Ariel Ford
+			</h3>
+		<p class="card-subtitle">@arilfrrod</a></p>
+		<button id="card-bin"><a href="file:///C:/Users/ariel/OneDrive/Documents/LKPD/Navbar/componen/portofoilp/LatihanHTML&CSS.html">Lihat Profil</a></button>
+</div>
+<div class="card">
+		<img class="card-img" src="asstes/img/b.jpg">
+			<h3 class="card-title">
+				marko
+			</h3>
+		<p class="card-subtitle">@arilfrrod</a></p>
+		<button id="card-bin"><a href="file:///C:/Users/ariel/OneDrive/Documents/LKPD/Navbar/componen/portofoilp/LatihanHTML&CSS.html">Lihat Profil</a></button>
+</div>
+<div class="card">
+		<img class="card-img" src="asstes/img/b.jpg">
+			<h3 class="card-title">
+				simic
+			</h3>
+		<p class="card-subtitle">@arilfrrod</a></p>
+		<button id="card-bin"><a href="file:///C:/Users/ariel/OneDrive/Documents/LKPD/Navbar/componen/portofoilp/LatihanHTML&CSS.html">Lihat Profil</a></button>
+</div>
+</div>
+</body>
+</html>
